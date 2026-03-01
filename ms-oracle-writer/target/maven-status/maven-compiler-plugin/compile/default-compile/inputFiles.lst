@@ -1,0 +1,15 @@
+C:\Users\Frozx\Desktop\CarpetaU\bimestre 5\kafka\S8\ms-oracle-writer\src\main\java\kafka\oraclewriter\config\KafkaConsumerConfig.java
+C:\Users\Frozx\Desktop\CarpetaU\bimestre 5\kafka\S8\ms-oracle-writer\src\main\java\kafka\oraclewriter\consumer\HorariosConsumer.java
+C:\Users\Frozx\Desktop\CarpetaU\bimestre 5\kafka\S8\ms-oracle-writer\src\main\java\kafka\oraclewriter\consumer\UbicacionesConsumer.java
+C:\Users\Frozx\Desktop\CarpetaU\bimestre 5\kafka\S8\ms-oracle-writer\src\main\java\kafka\oraclewriter\controller\ResumenController.java
+C:\Users\Frozx\Desktop\CarpetaU\bimestre 5\kafka\S8\ms-oracle-writer\src\main\java\kafka\oraclewriter\dto\HorarioEvent.java
+C:\Users\Frozx\Desktop\CarpetaU\bimestre 5\kafka\S8\ms-oracle-writer\src\main\java\kafka\oraclewriter\dto\UbicacionEvent.java
+C:\Users\Frozx\Desktop\CarpetaU\bimestre 5\kafka\S8\ms-oracle-writer\src\main\java\kafka\oraclewriter\entity\Horario.java
+C:\Users\Frozx\Desktop\CarpetaU\bimestre 5\kafka\S8\ms-oracle-writer\src\main\java\kafka\oraclewriter\entity\ResumenDiario.java
+C:\Users\Frozx\Desktop\CarpetaU\bimestre 5\kafka\S8\ms-oracle-writer\src\main\java\kafka\oraclewriter\entity\Ubicacion.java
+C:\Users\Frozx\Desktop\CarpetaU\bimestre 5\kafka\S8\ms-oracle-writer\src\main\java\kafka\oraclewriter\OracleWriterApplication.java
+C:\Users\Frozx\Desktop\CarpetaU\bimestre 5\kafka\S8\ms-oracle-writer\src\main\java\kafka\oraclewriter\repository\HorarioRepository.java
+C:\Users\Frozx\Desktop\CarpetaU\bimestre 5\kafka\S8\ms-oracle-writer\src\main\java\kafka\oraclewriter\repository\ResumenDiarioRepository.java
+C:\Users\Frozx\Desktop\CarpetaU\bimestre 5\kafka\S8\ms-oracle-writer\src\main\java\kafka\oraclewriter\repository\UbicacionRepository.java
+C:\Users\Frozx\Desktop\CarpetaU\bimestre 5\kafka\S8\ms-oracle-writer\src\main\java\kafka\oraclewriter\service\PersistenciaService.java
+C:\Users\Frozx\Desktop\CarpetaU\bimestre 5\kafka\S8\ms-oracle-writer\src\main\java\kafka\oraclewriter\service\ResumenService.java

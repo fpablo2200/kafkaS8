@@ -1,0 +1,56 @@
+server:
+  port: ${SERVER_PORT:8083}
+
+spring:
+  application:
+    name: ms-oracle-writer
+
+  # ======================== ORACLE DATASOURCE (Wallet) ========================
+  datasource:
+    url: jdbc:oracle:thin:@${ORACLE_TNS_ALIAS:cvumey7ye72z3rqr_high}?TNS_ADMIN=${TNS_ADMIN:/opt/oracle/wallet}
+    username: ${ORACLE_USER:ADMIN}
+    password: ${ORACLE_PASSWORD:changeme}
+    driver-class-name: oracle.jdbc.OracleDriver
+    hikari:
+      connection-timeout: 30000
+      maximum-pool-size: 5
+      minimum-idle: 2
+
+  jpa:
+    hibernate:
+      ddl-auto: none
+    database-platform: org.hibernate.dialect.OracleDialect
+    show-sql: ${JPA_SHOW_SQL:false}
+    properties:
+      hibernate:
+        format_sql: true
+
+  # ======================== KAFKA ========================
+  kafka:
+    bootstrap-servers: ${SPRING_KAFKA_BOOTSTRAP_SERVERS:localhost:29092}
+    consumer:
+      auto-offset-reset: earliest
+      key-deserializer: org.apache.kafka.common.serialization.StringDeserializer
+      value-deserializer: org.springframework.kafka.support.serializer.JsonDeserializer
+      properties:
+        spring.json.trusted.packages: "*"
+        spring.json.use.type.headers: false
+
+# ======================== RESUMEN DIARIO ========================
+resumen:
+  cron: ${RESUMEN_CRON:0 0 23 * * ?}
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info
+  endpoint:
+    health:
+      show-details: always
+
+logging:
+  level:
+    kafka.oraclewriter: DEBUG
+    org.apache.kafka: WARN
+    org.hibernate.SQL: ${SQL_LOG_LEVEL:WARN}

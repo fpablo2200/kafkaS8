@@ -1,0 +1,6 @@
+kafka\ubicaciones\controller\UbicacionesController.class
+kafka\ubicaciones\service\MockScheduler.class
+kafka\ubicaciones\service\UbicacionesProducerService.class
+kafka\ubicaciones\UbicacionesProducerApplication.class
+kafka\ubicaciones\dto\UbicacionEvent$UbicacionEventBuilder.class
+kafka\ubicaciones\dto\UbicacionEvent.class
